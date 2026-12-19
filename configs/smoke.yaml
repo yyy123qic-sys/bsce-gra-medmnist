@@ -1,0 +1,48 @@
+experiment_name: smoke_synthetic
+seed: 42
+seeds: [42]
+
+dataset:
+  name: synthetic
+  root: data/medmnist
+  size: 32
+  download: false
+  num_workers: 0
+  augment: false
+  in_channels: 1
+  num_classes: 2
+  num_train: 64
+  num_val: 32
+  num_test: 32
+
+model:
+  arch: resnet18
+  small_inputs: true
+
+loss:
+  name: bsce_gra
+  gamma: 3.0
+  norm: 2.0
+
+training:
+  epochs: 1
+  batch_size: 16
+  lr: 0.001
+  weight_decay: 0.0001
+  optimizer: adamw
+  momentum: 0.9
+  scheduler: cosine
+  early_stopping_patience: 0
+  device: cpu
+  deterministic: true
+  ts_max_iter: 20
+  ts_lr: 0.05
+
+evaluation:
+  n_bins: 15
+  target_coverages: [0.8, 0.9, 1.0]
+  max_error_examples: 8
+
+output:
+  root_dir: results/raw
+  save_checkpoint: true
