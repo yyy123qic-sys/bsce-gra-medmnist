@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Reproduction of Uncertainty Weighted Gradients for Model Calibration (CVPR 2025) on MedMNIST."
 readme = "README.md"
 license = { text = "MIT" }
-requires-python = ">=3.11,<3.13"
+requires-python = ">=3.11,<3.14"
 authors = [{ name = "BSCE-GRA MedMNIST Reproduction Contributors" }]
 keywords = [
     "model-calibration",
