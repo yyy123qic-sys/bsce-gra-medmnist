@@ -1,0 +1,22 @@
+# Hardware & Runtime Environment Record
+# Project: bsce-gra-medmnist (BSCE-GRA CVPR 2025 Reproduction)
+
+[Colab Formal Training Environment (12 runs: 4 losses x 3 seeds)]
+Platform        : Google Colab (Linux GPU runtime)
+GPU             : NVIDIA Tesla T4 (15 GB VRAM)
+NVIDIA Driver   : 580.82.07
+CUDA Version    : 13.0
+Python Version  : 3.13.18
+Dataset         : PneumoniaMNIST (MedMNIST v2, size=64, train=4708 / val=524 / test=624)
+Model           : MedMNISTResNet18 (small_inputs=True, 11,168,706 params)
+Training Setup  : 30 epochs, batch_size=64, AdamW (lr=1e-3, wd=1e-4), CosineAnnealingLR
+Seeds           : [42, 43, 44]
+Peak GPU Memory : ~1578.5 MB (~1.54 GiB)
+
+[Local Development & Offline Verification Environment]
+Platform        : Windows (CPU-only laptop, 8 GB RAM)
+Python Version  : 3.12.10
+PyTorch         : 2.16.0+cpu
+Torchvision     : 0.29.2+cpu
+CUDA Available  : False
+Purpose         : Unit tests, offline plotting/summarization, ruff lint & format checks

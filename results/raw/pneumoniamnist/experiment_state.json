@@ -1,0 +1,113 @@
+{
+  "completed": {
+    "pneumoniamnist/ce/seed_42": {
+      "run_dir": "/content/drive/MyDrive/bsce_gra_medmnist_results/raw/pneumoniamnist/ce/seed_42",
+      "status": "completed",
+      "temperature": 1.1338636875152588,
+      "test_acc": 0.8862179487179487,
+      "test_ece_cal": 0.08215720359580847,
+      "test_aurc_cal": 0.032288647076352386,
+      "runtime_sec": 483.28353973599997
+    },
+    "pneumoniamnist/ce/seed_43": {
+      "run_dir": "/content/drive/MyDrive/bsce_gra_medmnist_results/raw/pneumoniamnist/ce/seed_43",
+      "status": "completed",
+      "temperature": 1.3765807151794434,
+      "test_acc": 0.9102564102564102,
+      "test_ece_cal": 0.05431125868356808,
+      "test_aurc_cal": 0.02245243199286659,
+      "runtime_sec": 490.9943347369999
+    },
+    "pneumoniamnist/ce/seed_44": {
+      "run_dir": "/content/drive/MyDrive/bsce_gra_medmnist_results/raw/pneumoniamnist/ce/seed_44",
+      "status": "completed",
+      "temperature": 1.1842155456542969,
+      "test_acc": 0.8846153846153846,
+      "test_ece_cal": 0.07358527390465368,
+      "test_aurc_cal": 0.03262932497275449,
+      "runtime_sec": 491.46114397299993
+    },
+    "pneumoniamnist/focal/seed_42": {
+      "run_dir": "/content/drive/MyDrive/bsce_gra_medmnist_results/raw/pneumoniamnist/focal/seed_42",
+      "status": "completed",
+      "temperature": 0.4104788601398468,
+      "test_acc": 0.907051282051282,
+      "test_ece_cal": 0.06511127500820281,
+      "test_aurc_cal": 0.025209850348943748,
+      "runtime_sec": 491.8164388360001
+    },
+    "pneumoniamnist/focal/seed_43": {
+      "run_dir": "/content/drive/MyDrive/bsce_gra_medmnist_results/raw/pneumoniamnist/focal/seed_43",
+      "status": "completed",
+      "temperature": 0.4056001305580139,
+      "test_acc": 0.8846153846153846,
+      "test_ece_cal": 0.06763729093895535,
+      "test_aurc_cal": 0.03184994687122156,
+      "runtime_sec": 492.21979203
+    },
+    "pneumoniamnist/focal/seed_44": {
+      "run_dir": "/content/drive/MyDrive/bsce_gra_medmnist_results/raw/pneumoniamnist/focal/seed_44",
+      "status": "completed",
+      "temperature": 0.38951289653778076,
+      "test_acc": 0.8926282051282052,
+      "test_ece_cal": 0.06434401107173722,
+      "test_aurc_cal": 0.03263311978743672,
+      "runtime_sec": 492.26097210399985
+    },
+    "pneumoniamnist/bsce_gra/seed_42": {
+      "run_dir": "/content/drive/MyDrive/bsce_gra_medmnist_results/raw/pneumoniamnist/bsce_gra/seed_42",
+      "status": "completed",
+      "temperature": 0.41678428649902344,
+      "test_acc": 0.9166666666666666,
+      "test_ece_cal": 0.046290836274324676,
+      "test_aurc_cal": 0.019829269720275888,
+      "runtime_sec": 492.54822334699975
+    },
+    "pneumoniamnist/bsce_gra/seed_43": {
+      "run_dir": "/content/drive/MyDrive/bsce_gra_medmnist_results/raw/pneumoniamnist/bsce_gra/seed_43",
+      "status": "completed",
+      "temperature": 0.3830868601799011,
+      "test_acc": 0.8942307692307693,
+      "test_ece_cal": 0.059917303415143376,
+      "test_aurc_cal": 0.03136985591100177,
+      "runtime_sec": 491.4828539679993
+    },
+    "pneumoniamnist/bsce_gra/seed_44": {
+      "run_dir": "/content/drive/MyDrive/bsce_gra_medmnist_results/raw/pneumoniamnist/bsce_gra/seed_44",
+      "status": "completed",
+      "temperature": 0.3255341649055481,
+      "test_acc": 0.8958333333333334,
+      "test_ece_cal": 0.06347935618734178,
+      "test_aurc_cal": 0.026450311498436168,
+      "runtime_sec": 492.1374684379998
+    },
+    "pneumoniamnist/bsce_no_detach/seed_42": {
+      "run_dir": "/content/drive/MyDrive/bsce_gra_medmnist_results/raw/pneumoniamnist/bsce_no_detach/seed_42",
+      "status": "completed",
+      "temperature": 0.4178764522075653,
+      "test_acc": 0.8990384615384616,
+      "test_ece_cal": 0.053881258854631936,
+      "test_aurc_cal": 0.025082084426138535,
+      "runtime_sec": 492.769476771
+    },
+    "pneumoniamnist/bsce_no_detach/seed_43": {
+      "run_dir": "/content/drive/MyDrive/bsce_gra_medmnist_results/raw/pneumoniamnist/bsce_no_detach/seed_43",
+      "status": "completed",
+      "temperature": 0.44841468334198,
+      "test_acc": 0.9022435897435898,
+      "test_ece_cal": 0.055611965252274284,
+      "test_aurc_cal": 0.026389396398347503,
+      "runtime_sec": 492.3235043570003
+    },
+    "pneumoniamnist/bsce_no_detach/seed_44": {
+      "run_dir": "/content/drive/MyDrive/bsce_gra_medmnist_results/raw/pneumoniamnist/bsce_no_detach/seed_44",
+      "status": "completed",
+      "temperature": 0.40368932485580444,
+      "test_acc": 0.8942307692307693,
+      "test_ece_cal": 0.06349587757015396,
+      "test_aurc_cal": 0.030080904228160392,
+      "runtime_sec": 491.66364403100033
+    }
+  },
+  "updated_at": "2026-12-19T14:59:36.424515+00:00"
+}

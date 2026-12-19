@@ -60,6 +60,8 @@ def test_end_to_end_smoke_and_summarize(tmp_path: Path) -> None:
 
     out_dir = tmp_path / "summary"
     artifacts = summarize_and_plot(raw_dir=raw_dir, output_dir=out_dir)
+    assert "efficiency_csv" in artifacts
+    assert "efficiency_md" in artifacts
     for artifact_path in artifacts.values():
         assert artifact_path.is_file()
         assert artifact_path.stat().st_size > 0
