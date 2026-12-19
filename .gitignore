@@ -18,13 +18,14 @@ build/
 .mypy_cache/
 .coverage
 
-# Experiment outputs & checkpoints
-results/raw/
-results/figures/
-results/tables/
+# Large checkpoints & binary prediction arrays (keep tables, figures, and JSON/CSV metrics)
 checkpoints/
 *.pt
 *.pth
+results/raw/**/*.npz
+results/raw/**/*.npy
+results/raw/**/*.pt
+results/raw/**/*.pth
 
 # Local datasets
 data/*.npz
