@@ -136,7 +136,7 @@ python scripts/summarize_and_plot.py --raw-dir results/raw --output-dir results
 
 ## Author & Contribution Statement
 
-个人独立完成 — **24计算机1班 杨承启 (学号: 202225310327)**
+个人独立完成 — ****
 
 ## Citation
 
